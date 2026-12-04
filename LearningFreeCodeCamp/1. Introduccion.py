@@ -42,7 +42,7 @@ my_var_1 = 'Hello world'
 my_var_2 = 21
 
 print(type(my_var_1)) # <class 'str'>
-print(type (my_var_2)) # <class 'int'>
+print(type(my_var_2)) # <class 'int'>
 
 #-----------------Para saber si una variable es de un tipo de dato específico-----------------
 

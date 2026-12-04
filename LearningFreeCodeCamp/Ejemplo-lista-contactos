@@ -1,0 +1,20 @@
+ListaContacto = [
+    {
+        "nombre": "Juan Perez",
+        "numero": "555-1234",
+        "correo": "juanperez@gmail.com"
+    },
+    {
+        "nombre": "Pedro Martinez",
+        "numero": "555-5678",
+        "correo": "pedromartinez@gmail.com"
+    }
+]
+
+for contacto in ListaContacto:
+    print("Nombre:", contacto.get("nombre", "N/A"))
+    print("Número:", contacto.get("numero", "N/A"))
+    print("Correo:", contacto.get("correo", "N/A"))
+    print("--------------------")
+
+# print(ListaContacto)

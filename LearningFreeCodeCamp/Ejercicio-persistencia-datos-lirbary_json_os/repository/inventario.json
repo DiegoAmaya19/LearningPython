@@ -1,0 +1,12 @@
+[
+    {
+        "serial": "12345",
+        "modelo": "Modelo A",
+        "precio": 1000
+    },
+    {
+        "serial": "67890",
+        "modelo": "Modelo B",
+        "precio": 1500
+    }
+]
