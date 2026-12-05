@@ -8,8 +8,8 @@ class ComputerService:
                 
         return repo.cargar_datos() # Carga los datos del archivo JSON al iniciar la aplicación
     
-    def postComputer(self, computer):
+    def create(self, computer):
         
-        self.computer = computer
-        
-        repo.guardar_datos(self.computer)
+        inventario = repo.cargar_datos()
+        inventario.append(computer)
+        repo.guardar_datos(inventario)
